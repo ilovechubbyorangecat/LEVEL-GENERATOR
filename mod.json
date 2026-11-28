@@ -1,0 +1,24 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "indogamer777.wave-generator",
+	"name": "Wave Generator",
+	"version": "v1.0.0",
+	"developer": "indogamer777",
+	"description": "Very cool mod",
+	"tags": [
+		"editor",
+		"level-editor",
+		"level-generation",
+		"wave",
+		"music"
+	],
+	"links": {
+		"source": "https://github.com/ilovechubbyorangecat/LEVEL-GENERATOR"
+	}
+}

@@ -63,6 +63,16 @@ Notes:
 - Speed values (units/sec) and the whole difficulty table are centralized constants — see
   `src/WaveGenerator.cpp` and `src/Difficulty.hpp`.
 
+## Downloading the mod (no tools required)
+
+This repo has a GitHub Actions workflow that builds the mod automatically — no commands, no SDK install:
+
+1. Go to the repo's **Actions** tab → **Build Geode Mod** (runs on every push and on pull requests; you can also hit **Run workflow**)
+2. Open the latest run, wait for the five builds (Windows / macOS / iOS / Android32 / Android64) and the **Package builds** job to finish
+3. Scroll to **Artifacts** and download **`wave-generator-geode`** — inside is a single
+   `indogamer777.wave-generator.geode` containing all five platforms
+4. Drop it into your Geometry Dash folder at `geode/mods/` and restart the game
+
 ## Building
 
 Requires [Geode CLI](https://github.com/geode-sdk/cli) and the Geode SDK.

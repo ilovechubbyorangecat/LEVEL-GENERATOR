@@ -1,0 +1,15 @@
+# Geode build output
+.build-*/
+build/
+*.geode
+
+# IDEs / editors
+.idea/
+.vs/
+.vscode/
+*.suo
+*.user
+
+# OS junk
+.DS_Store
+Thumbs.db
